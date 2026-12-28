@@ -1,0 +1,6 @@
+{
+  "name": "Barbearia Irmãos Dias",
+  "description": "Sistema web de agendamento online, clube de assinaturas mensais e gestão operacional para a Barbearia Irmãos Dias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
